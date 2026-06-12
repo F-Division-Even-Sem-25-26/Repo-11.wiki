@@ -1,0 +1,2 @@
+Introduction
+After generating multiple design concepts for the Automatic Fruit Peeling Machine, a systematic concept evaluation process was performed. A weighted decision-making approach was used to compare the alternative concepts based on important design objectives. The selected concept was then decomposed into functional subsystems to develop the product architecture.
